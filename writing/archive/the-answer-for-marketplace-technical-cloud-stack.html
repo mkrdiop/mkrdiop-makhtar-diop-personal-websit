@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The answer for marketplace technical Cloud Stack. - Makhtar Diop | Writing Archive</title>
+    <link rel="stylesheet" href="/writing/archive.css">
+</head>
+<body><div class="archive-context-banner"><a href="/writing.html">Writing</a><span>Historical text - reproduced from the restored archive - not copyedited</span><a href="https://makhtar-diop-blog.vercel.app/posts/the-answer-for-marketplace-technical-cloud-stack.html" target="_blank" rel="noopener noreferrer">View restored archive record</a></div>
+    <div class="container">
+        <a href="/writing.html" class="back-link">&larr; Back to all articles</a>
+        <article>
+            <div class="post-meta">Archive capture: 2021-12-01 | By Papa Makhtar Diop</div>
+            <article><section></section><span></span><div><div><div></div><section><div><div><div><h1>The answer for marketplace technical Cloud Stack.</h1><div><div><div><div><a href="/writing.html"><img alt="Diop Makhtar" loading="lazy" src="https://makhtar-diop-blog.vercel.app/images/c8a053f64581.jpeg"/></a></div><div><div><div><span><a href="/writing.html"><p>Diop Makhtar</p></a></span></div></div><span><a href="https://medium.com/the-answer-for-marketplace-technical-cloud-stack-f7b4ef23c3b2?source=post_page-----f7b4ef23c3b2-----------------------------------"><p><span></span><span>Jul 18, 2020</span><span>·</span>2 min read</p></a></span></div></div><div><div><div><div><div></div></div></div><div></div></div></div></div></div></div><figure><div><img alt="" loading="lazy" src="https://makhtar-diop-blog.vercel.app/images/066264c92983.png"/></div><figcaption>marketplace cloud stack title</figcaption></figure><p>look at<a href="https://medium.com/@solidarcashnetwork/better-marketplace-technical-architecture-2b0f07d8ca8a?source=social.tw"> my preceding post</a> to know why the following question.</p><p>What will happen if you remove the database server?</p><figure><div><div><div><div><img alt="" loading="lazy" src="https://makhtar-diop-blog.vercel.app/images/d52c785b0e5d.png"/></div></div></div></div><figcaption>Removing database server from a marketplace tech stack</figcaption></figure><p>The answer is you will pay less in infrastructure. But how can you get the data of the listing you don't have a database server. If we take again our example which was the marketplace ETSY</p><figure><div><div><div><div><div><img alt="" loading="lazy" src="https://makhtar-diop-blog.vercel.app/images/4a4e6b0fe289.png"/></div></div></div></div></div><figcaption>ETSY marketplace page</figcaption></figure><p>You can see that the elements of the listing are almost static.</p><p>These data records can be stored<span><span> </span></span>in preprocessed JSON files. These JSON files will be saved into the webserver. For a cloud infrastructure, they will be saved into a storage server like Cloudfront for Amazon or Azure CDN for Microsoft. I computed the pricing difference using different cloud providers but it is a long complex spreadsheet that I cannot share here. It will be part of the book I am writing about this topic. CDN is way cheaper than DB whatever database system it is. Know that It is not a simple Architecture to implement because it needs a refactoring of the code of your platform. This refactoring may not be an opportunity for a small traffic website but a high traffic website can make a big cost saving by implementing this simple solution which avoids the requests from the database server.</p><p>Here is the solution</p><figure><div><div><div><div><img alt="" loading="lazy" src="https://makhtar-diop-blog.vercel.app/images/d52c785b0e5d.png"/></div></div></div></div><figcaption>Solution for hosting the marketplace listing using CDN like Cloudfront from Amazon</figcaption></figure><p>But What will happen if we don't use CDN?</p></div></div></section></div></div></article>
+        </article>
+        <footer>
+            &copy; Papa Makhtar Diop &bull; Restored static archive
+        </footer>
+    </div>
+</body>
+</html>
